@@ -5,7 +5,7 @@ I am a **Software Engineer** focused on building high-performance backend system
 ### 🛠 Tech Stack
 
 * **Languages:** C++, JavaScript, TypeScript, SQL, Python
-* **Backend:** Crow, Oat++, Drogon (C++), Node.js, Django, FastAPI
+* **Backend:** Node.js, Django, FastAPI
 * **Frontend:** React, Next.js (App Router), Tailwind CSS
 * **Tools & Environment:** Linux (Debian), Windows, Git
 

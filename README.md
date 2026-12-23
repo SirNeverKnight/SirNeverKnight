@@ -11,7 +11,7 @@ I am a **Software Engineer** focused on building high-performance backend system
 
 ---
 
-[![](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
+
 
 <!--
 **SirNeverKnight/SirNeverKnight** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
